@@ -123,11 +123,9 @@ class Shark(Fish):
     def type(self):
         print("shark")
 
-# Creating objects
 obj_goldfish = Fish()
 obj_hammerhead = Shark()
 
-# Calling methods using for loop
 for obj in (obj_goldfish, obj_hammerhead):
     obj.type()
 ## OUTPUT
@@ -167,18 +165,16 @@ To write a Python program that demonstrates **operator overloading** by overload
 class A:
     def __init__(self, a):
         self.a = a
-
+   
     def __lt__(self, o):
         if self.a < o.a:
             return "ob1 is less than ob2"
         else:
             return "ob2 is less than ob1"
 
-# Creating objects
 ob1 = A(2)
 ob2 = A(3)
 
-# Using overloaded < operator
 print(ob1 < ob2)
 ## Output
 ob1 is less than ob2
@@ -231,17 +227,14 @@ class Mango:
         print("Yellow")
 
 
-# Generic function
 def func(obj):
     obj.type()
     obj.color()
 
 
-# Creating objects
 obj_beans = Beans()
 obj_mango = Mango()
 
-# Calling function
 func(obj_beans)
 func(obj_mango)
 ## Output
