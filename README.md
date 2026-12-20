@@ -29,7 +29,7 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 ---
 
 ## 💻 Program
-'''python
+```python
 from abc import ABC, abstractmethod
 class Shape(ABC):
     @abstractmethod
@@ -50,7 +50,8 @@ r = Rectangle()
 c = Circle()
 print("Area of Rectangle:", r.calculate_area())
 print("Area of Circle:", c.calculate_area())
-'''
+```
+
 ## Output
 Area of Rectangle: 50
 Area of Circle: 153.86
@@ -83,7 +84,7 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 ---
 
 ## 💻 Program
-'''python
+```python
 class Rectangle:
     def __init__(self, length, breadth):
         self.__length = length
@@ -94,7 +95,7 @@ class Rectangle:
         print("Breadth:", self.__breadth)
 r = Rectangle(10, 5)
 r.display()
-'''
+```
 ## Output
 Length: 10
 Breadth: 5
@@ -119,7 +120,7 @@ To write a Python program that demonstrates class inheritance by creating a pare
 7. Output will demonstrate method overriding: printing `"fish"` and `"shark"` accordingly.
 
 ## 💻 PROGRAM:
-'''python
+```python
 class Fish:
     def type(self):
         print("fish")
@@ -133,7 +134,7 @@ obj_hammerhead = Shark()
 
 for obj in (obj_goldfish, obj_hammerhead):
     obj.type()
-'''
+```
 ## OUTPUT
 fish
 shark
@@ -168,7 +169,7 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
-'''python
+```python
 class A:
     def __init__(self, a):
         self.a = a
@@ -183,7 +184,7 @@ ob1 = A(2)
 ob2 = A(3)
 
 print(ob1 < ob2)
-'''
+```
 ## Output
 ob1 is less than ob2
 ## Result
@@ -219,7 +220,7 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
-'''python
+```python
 class Beans:
     def type(self):
         print("Vegetable")
@@ -246,7 +247,7 @@ obj_mango = Mango()
 
 func(obj_beans)
 func(obj_mango)
-'''
+```
 ## Output
 Vegetable
 Green
